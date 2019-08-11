@@ -1,1 +1,1 @@
-Welcome to the candybar-sample wiki!
+Welcome to CandyBar Wiki. Let's Start this.

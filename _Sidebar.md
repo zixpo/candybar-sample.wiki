@@ -19,4 +19,4 @@
 
 # General Helps (Not Part of Dashboard)
 * [Creating OneSignal App](https://github.com/zixpo/candybar-sample/wiki/Creating-OneSignal-App)
-* [Finding Mistake in JSON](https://github.com/zixpo/candybar-sample/wiki/Finding Mistake in JSON)
+* [Finding Mistake in JSON](https://github.com/zixpo/candybar-sample/wiki/Finding-Mistake-in-JSON)

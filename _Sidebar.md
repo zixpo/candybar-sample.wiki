@@ -17,6 +17,7 @@
 * [Changing App's Version](https://github.com/zixpo/candybar-sample/wiki/Changing-App-Version)
 * [Setting up AppUpdater](https://github.com/zixpo/candybar-sample/wiki/Setting-up-AppUpdater)
 
-# General Helps (Not Part of Dashboard)
+# Tips and Tricks
 * [Creating OneSignal App](https://github.com/zixpo/candybar-sample/wiki/Creating-OneSignal-App)
 * [Finding Mistake in JSON](https://github.com/zixpo/candybar-sample/wiki/Finding-Mistake-in-JSON)
+* [App Installed from Playstore or Not](https://github.com/zixpo/candybar-sample/wiki/App-Installed-from-Playstore-or-Not)

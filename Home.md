@@ -1,1 +1,1 @@
-Welcome to CandyBar Wiki. Let's Start this.
+Welcome to CandyBar Wiki. Use the Sidebar to get Started.

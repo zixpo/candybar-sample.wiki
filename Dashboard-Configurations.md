@@ -8,24 +8,21 @@ Basically it provides some options, but it must be configured programmatically. 
 ```java
 public class CandyBar extends CandyBarApplication {
 
-    @Override
-    public void onCreate() {
-        initApplication();
-    }
-}
-```
-2. Declare the configuration class and pass it to `initApplication()`
-```java
-public class CandyBar extends CandyBarApplication {
+  @NonNull
+  @Override
+  public Configuration onInit() {
+      // Sample configuration
+      Configuration configuration = new Configuration();
 
-    @Override
-    public void onCreate() {
-        Configuration configuration = new Configuration();
-        initApplication(configuration);
-    }
+      configuration.setGenerateAppFilter(true);
+      configuration.setGenerateAppMap(true);
+      configuration.setGenerateThemeResources(true);
+
+      return configuration;
+  }
 }
 ```
-3. At the moment you are using default generated configuration, you can customize it based on your needs. These are available customization,
+2. At the moment you are using default generated configuration, you can customize it based on your needs. These are available customization,
 * `setGenerateAppFilter(boolean)` &#8594; Generate `appfilter.xml` when building icon request
 * `setGenerateAppMap(boolean)` &#8594; Generate `appmap.xml` when building icon request
 * `setGenerateThemeResources(boolean)` &#8594; Generate `theme_resources.xml` when building icon request
@@ -91,8 +88,9 @@ Here a sample configuration
 ```java
 public class CandyBar extends CandyBarApplication {
 
+    @NonNull
     @Override
-    public void onCreate() {
+    public void onInit() {
         Configuration configuration = new Configuration();
 
         configuration.setGenerateAppFilter(true);
@@ -113,7 +111,7 @@ public class CandyBar extends CandyBarApplication {
                 "Games", "Apps"
         });
 
-        initApplication(configuration);
+        return configuration;
     }
 }
 ```

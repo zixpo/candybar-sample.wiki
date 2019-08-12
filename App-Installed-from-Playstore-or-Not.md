@@ -4,6 +4,9 @@ You will find Letter "R" After App Version Declaration in Request Email Body, li
 ```
 App Version: 0.2 R
 ```
+If you find some line like that in Your Icon Request Email, your app is installed from playstore by the user.
+
+
 If Your App Installed Outside of Playstore, there will be no "R" like this
 ```
 App Version: 0.2

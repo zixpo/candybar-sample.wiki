@@ -4,6 +4,7 @@
 * [Setting up Colors](https://github.com/zixpo/candybar-sample/wiki/Setting-up-Colors)
 
 # Optional
+* [Dashboard Configurations](https://github.com/zixpo/candybar-sample/wiki/Dashboard-Configurations)
 * [Changing Font](https://github.com/zixpo/candybar-sample/wiki/Changing-Font)
 * [Changing Navigation Drawer Icons](https://github.com/zixpo/candybar-sample/wiki/Changing-Navigation-Drawer-Icons)
 * [Changing Launcher Icons](https://github.com/zixpo/candybar-sample/wiki/Changing-Launcher-Icons)

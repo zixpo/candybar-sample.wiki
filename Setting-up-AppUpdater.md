@@ -3,7 +3,12 @@ You will make a JSON with few Informations Like Latest App Version. AppUpdater w
 
 Open `dashboard_configuration.xml`.
 
-You can find line like this `<string name="update_json_link">https://zixpo.github.io/candybar-sources/update.json</string>`. Replace `https://zixpo.github.io/candybar-sources/update.json` with link to Your Apps JSON's Link. If you don't want it Leave it Empty, You can Go back if you left it empty.
+You can find line like this `<string name="update_json_link"></string>`. Add link to Your Appcs JSON's Link. Something like this
+```xml
+<string name="update_json_link">https://your.website.com/link/to/updater.json</string>
+```
+
+If you don't want it Leave it Empty, You can Go back if you left it empty.
 
 The Link will be Used for Checking your app for Updates. The JSON which will be used for AppUpdater will Look Like this -
 ```json

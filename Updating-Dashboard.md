@@ -1,20 +1,46 @@
-### From v3.5.0-b5 to v3.5.0-b6
-#### 1. Change CandyBar Version in `build.gradle`
+## From v3.5.0-b5 to v3.5.0-b6
+### Changes in `build.gradle`
 * Go to `app/build.gradle` or `build.gradle(Module : app)`
 * Find this line
 ```gradle
 implementation 'com.github.zixpo:candybar:v3.5.0-b5'
 ```
 * Change `v3.5.0-b5` to `v3.5.0-b6`
+* Remove these lines
+```gradle
+implementation 'androidx.annotation:annotation:1.0.0'
+implementation 'androidx.appcompat:appcompat:1.0.0'
+implementation 'com.google.android.apps.muzei:muzei-api:2.0'
+```
+* Find this line
+```gradle
+implementation 'com.onesignal:OneSignal:3.9.1'
+```
+* Change it to
+```gradle
+implementation 'com.onesignal:OneSignal:3.10.7'
+```
 * Do Gradle Sync.
 
-#### Configuration Changes
+### Changes in `AndroidManifest.xml`
+* Replace Your `AndroidManifest.xml` with [this](https://raw.githubusercontent.com/zixpo/candybar-sample/master/app/src/main/AndroidManifest.xml)
+* Find `com.candybar.sample` and replace it with your app's Package Name.
+
+### Remove `MuzeiActivity`
+* Find `MuzeiActivity.java` and Delete it. It is probably in `app/src/main/java/.../activities/MuzeiActivity.java` or `app/java/.../activities/MuzeiActivity.java`.
+
+### Changes in `dashboard_configurations.xml`
 * Go to `dashboard_configuration.xml`
 * There are New Configs, You've to add them manually. All configs are inside of `<resources></resources>`, So you've to add these new Configurations inside of this.
 * Go to line before `</resources>` and add these lines (Simply Copy and Paste them)
+
 ```xml
 <!-- If you set it to true, your user can even choose non-mailing app for requesting Icons -->
 <bool name="enable_non_mail_app_request">false</bool>
+
+<!-- Icon Request Email Subject. Leave Empty to Use Deafult Subject. -->
+<string name="request_email_subject"></string>
+<string name="premium_request_email_subject"></string>
 
 <!-- CandyBar Config JSON Link -->
 <string name="config_json_link"></string>
@@ -27,8 +53,12 @@ implementation 'com.github.zixpo:candybar:v3.5.0-b5'
 
 <!-- Enable JSON Data check before Requesting Icons -->
 <bool name="json_check_before_request">true</bool>
+
+<!-- Show Intro Guides on First Run -->
+<bool name="show_intro">false</bool>
 ```
-* Remove this line (Because CandyBar Now Checks for Update from `candybar_config_json`)
+* Remove this line (Because CandyBar Now Checks for Update from `config_json`)
+
 ```xml
 <string name="update_json_link"></string>
 ```

@@ -14,6 +14,7 @@
 * [Enabling OneSignal Notifications](https://github.com/zixpo/candybar-sample/wiki/Enabling-OneSignal-Notifications)
 * [Enabling InApp Purchases (Donations and Premium Requests)](https://github.com/zixpo/candybar-sample/wiki/Enabling-InApp-Purchases)
 * [Wallpaper JSON](https://github.com/zixpo/candybar-sample/wiki/Wallpaper-JSON)
+* [Changing Clock Images](https://github.com/zixpo/candybar-sample/wiki/Changing-Clock-Images)
 
 # Updating App (Follow Even First Time)
 * [Setting up Changelog](https://github.com/zixpo/candybar-sample/wiki/Setting-Changelog)

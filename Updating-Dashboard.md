@@ -29,6 +29,9 @@ implementation 'com.onesignal:OneSignal:3.10.7'
 ### Remove `MuzeiActivity`
 * Find `MuzeiActivity.java` and Delete it. It is probably in `app/src/main/java/.../activities/MuzeiActivity.java` or `app/java/.../activities/MuzeiActivity.java`.
 
+### Add New Java Files
+* Download [MuzeiService.java](https://raw.githubusercontent.com/zixpo/candybar-sample/master/app/src/main/java/com/candybar/sample/services/MuzeiService.java) and [ClockWidget.java](https://raw.githubusercontent.com/zixpo/candybar-sample/master/app/src/main/java/com/candybar/sample/services/ClockWidget.java) to a folder. Copy these two files and go to `app/src/main/java/.../services` and Paste these. Open these two files and replace `com.candybar.sample` with your app's package name.
+
 ### Changes in `dashboard_configurations.xml`
 * Go to `dashboard_configuration.xml`
 * There are New Configs, You've to add them manually. All configs are inside of `<resources></resources>`, So you've to add these new Configurations inside of this.

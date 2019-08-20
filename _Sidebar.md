@@ -1,3 +1,5 @@
+#### [Updating Dashboard](https://github.com/zixpo/candybar-sample/wiki/Updating-Dashboard)
+
 # Necessary Parts
 * [Setting up Package](https://github.com/zixpo/candybar-sample/wiki/Setting-up-Package)
 * [Changing App Icon](https://github.com/zixpo/candybar-sample/wiki/Changing-App-Icon)

@@ -1,11 +1,11 @@
-## From v3.5.0-b5 to v3.5.0-b6
+## From v3.5.0-b5 to v3.5.0-beta.6
 ### Changes in `build.gradle`
 * Go to `app/build.gradle` or `build.gradle(Module : app)`
 * Find this line
 ```gradle
 implementation 'com.github.zixpo:candybar:v3.5.0-b5'
 ```
-* Change `v3.5.0-b5` to `v3.5.0-b6`
+* Change `v3.5.0-b5` to `v3.5.0-beta.6`
 * Remove these lines
 ```gradle
 implementation 'androidx.annotation:annotation:1.0.0'
@@ -31,6 +31,7 @@ implementation 'com.onesignal:OneSignal:3.10.7'
 
 ### Add New Java Files
 * Download [MuzeiService.java](https://raw.githubusercontent.com/zixpo/candybar-sample/master/app/src/main/java/com/candybar/sample/services/MuzeiService.java) and [ClockWidget.java](https://raw.githubusercontent.com/zixpo/candybar-sample/master/app/src/main/java/com/candybar/sample/services/ClockWidget.java) to a folder. Copy these two files and go to `app/src/main/java/.../services` and Paste these. Open these two files and replace `com.candybar.sample` with your app's package name.
+* Download [shortcut.xml](https://raw.githubusercontent.com/zixpo/candybar-sample/master/app/src/main/res/xml/shortcuts.xml) and Paste it to `app/src/main/res/xml/shortcut.xml`. Replace `com.candybar.sample` with your app's package name.
 
 ### Changes in `dashboard_configurations.xml`
 * Go to `dashboard_configuration.xml`

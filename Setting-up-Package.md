@@ -22,29 +22,9 @@ Let the Gradle Sync for the First Time. Wait until it Finishes.
 
 * Select activities, applications, licenses, services packages. Cut them (Ctrl+x). Paste them to your newly created package. Delete Blank Package.
 
-### 4. Changing `applicationId` in `build.gradle`
-* Open `build.gradle` file which is located in `app/build.gradle` or open `build.gradle(Module: app)`
-
-* You can Find lines like this
-```gradle
-defaultConfig {
-        applicationId "com.candybar.sample"
-        minSdkVersion rootProject.ext.MinSdk
-        targetSdkVersion rootProject.ext.TargetSdk
-        versionCode 1
-        versionName "1.0"
-        ...
-}
-```
-* Replace `com.candybar.sample` with your package name, ignore if already replaced.
-
-### 5. Changing Package name in `AndroidManifest.xml`
-* Open `AndroidManifest.xml`, you can find it in `app/AndroidManifest.xml` or `app/manifests/AndroidManifest.xml`.
-* You can Find Line like this
-```xml
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:installLocation="auto"
-    package="com.candybar.sample">
-```
-* Replace `com.candybar.sample` with your package name.
+### 4. Changing Package Name in Other Places
+* In Android Studio go to `Edit > Find > Replace in Path`
+* In First Text input box write `com.candybar.sample` and in Second input box write your app's package name
+* Choose `In Project`
+* Click `Replace All`
+* Do Gradle Sync.

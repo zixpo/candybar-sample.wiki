@@ -1,3 +1,19 @@
+## From v3.5.0-beta.6 to v3.5.0-beta.6.1
+### Change Gradle Versions
+* Go to `gradle/gradle-wraper.properties`
+* Replace `gradle-5.1.1-all.zip` with `gradle-5.4.1-all.zip`
+* Go to `build.gradle` or `build.gradle(Project : SomeName)`
+* Replace `classpath 'com.android.tools.build:gradle:3.4.2'` with `classpath 'com.android.tools.build:gradle:3.5.0'`.
+
+### Change CandyBar Library Version
+* Go to `app/build.gradle` or `build.gradle(Module : app)`
+* Find this line
+```gradle
+implementation 'com.github.zixpo:candybar:v3.5.0-beta.6'
+```
+* Change `v3.5.0-beta.6` to `v3.5.0-beta.6.1`
+* Do Gradle Sync.
+
 ## From v3.5.0-b5 to v3.5.0-beta.6
 ### Changes in `build.gradle`
 * Go to `app/build.gradle` or `build.gradle(Module : app)`

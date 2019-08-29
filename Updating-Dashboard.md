@@ -1,11 +1,11 @@
-## From v3.5.0-beta.6.1 to v3.5.0-beta.6.2
+## From v3.5.0-beta.6.1 to v3.5.0-beta.6.3
 ### Change CandyBar Library Version
 * Go to `app/build.gradle` or `build.gradle(Module : app)`
 * Find this line
 ```gradle
 implementation 'com.github.zixpo:candybar:v3.5.0-beta.6.1'
 ```
-* Change `v3.5.0-beta.6.1` to `v3.5.0-beta.6.2`
+* Change `v3.5.0-beta.6.1` to `v3.5.0-beta.6.3`
 * Do Gradle Sync.
 
 ### Add `launchers.xml`

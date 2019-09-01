@@ -12,7 +12,7 @@
 * [Changing Font](https://github.com/zixpo/candybar-sample/wiki/Changing-Font)
 * [Changing Navigation Drawer Icons](https://github.com/zixpo/candybar-sample/wiki/Changing-Navigation-Drawer-Icons)
 * [Changing Apply Section Images](https://github.com/zixpo/candybar-sample/wiki/Changing-Apply-Section-Images)
-* [Excluding Certain Name Inside Icons Preview](https://github.com/zixpo/candybar-sample/wiki/Excluding-Certain-Name-Inside-Icons-Preview)
+* [Excluding Certain Name Inside Icon Preview](https://github.com/zixpo/candybar-sample/wiki/Excluding-Certain-Name-Inside-Icon-Preview)
 * [Enabling OneSignal Notifications](https://github.com/zixpo/candybar-sample/wiki/Enabling-OneSignal-Notifications)
 * [Enabling InApp Purchases (Donations and Premium Requests)](https://github.com/zixpo/candybar-sample/wiki/Enabling-InApp-Purchases)
 * [Wallpaper JSON](https://github.com/zixpo/candybar-sample/wiki/Wallpaper-JSON)

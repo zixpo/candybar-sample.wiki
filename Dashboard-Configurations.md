@@ -90,7 +90,7 @@ public class CandyBar extends CandyBarApplication {
 
     @NonNull
     @Override
-    public void onInit() {
+    public Configuration onInit() {
         Configuration configuration = new Configuration();
 
         configuration.setGenerateAppFilter(true);

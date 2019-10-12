@@ -43,8 +43,9 @@ import candybar.libs.utils.JsonStructure;
 
 public class CandyBar extends CandyBarApplication {
 
+    @NonNull
     @Override
-    public void onCreate() {
+    public Configuration onInit() {
         Configuration configuration = new Configuration();
 
         // This is Default JSON Structure
@@ -56,7 +57,7 @@ public class CandyBar extends CandyBarApplication {
                         .thumbUrl("thumbUrl")     //-->  Wallpaper's Thumbnail's URL
                         .build());
 
-        initApplication(configuration);
+        return configuration;
     }
 }
 ```

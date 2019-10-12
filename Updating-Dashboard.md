@@ -1,3 +1,11 @@
+## From `v3.5.0-beta.6.4` to `v3.5.0-beta.6.5`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/6a357f42226559d6cd2a2c5954698960a39ebf9f) commit.
+- Do Gradle Sync, Clean Project.
+
+## From `v3.5.0-beta.6.3` to `v3.5.0-beta.6.4`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/75e76136f57ca85cfda9b872783978a1e93cc3c4) commit.
+- Do Gradle Sync, Clean Project.
+
 ## From v3.5.0-beta.6.1 to v3.5.0-beta.6.3
 ### Change CandyBar Library Version
 * Go to `app/build.gradle` or `build.gradle(Module : app)`

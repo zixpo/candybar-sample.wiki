@@ -48,6 +48,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 
 * `home_description` &#8594; Description below home image. If you don't want to show description just set this to empty `<string name="home_description"></string>`.
 * `google_play_dev` &#8594; Link to google play store developer. If you don't want to show this just set to empty `<string name="google_play_dev"></string>`.
+* `use_flat_card` &#8594; `(false)` To use new flat styled card set it to `(true)`.
 
 #### Home Buttons
 * `rate_and_review_link` &#8594; The link which will open when you press "Rate and Review" Button.

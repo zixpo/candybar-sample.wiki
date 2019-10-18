@@ -39,7 +39,7 @@ This is the Default Wallpaper JSON Structure of CandyBar
 _Here an example_
 
 ```java
-import candybar.libs.utils.JsonStructure;
+import candybar.lib.utils.JsonStructure;
 
 public class CandyBar extends CandyBarApplication {
 

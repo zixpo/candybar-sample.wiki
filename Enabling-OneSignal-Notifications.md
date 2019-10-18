@@ -17,7 +17,7 @@ OneSignal can be used to see how much people are using your app. Let's Fire up O
 onesignal_app_id: "ONESIGNAL APP ID"
 ```
 * Replace `ONESIGNAL APP ID` with your OneSignal app ID we just retrieved
-* Go to Line `80` you can find `//implementation` here, replace it with `implementation`
+* Go to Line `79` you can find `//implementation`, replace it with `implementation`
 
 #### Setting Up `CandyBar.java`
 * Open `app/src/main/java/.../applications/CandyBar.java`

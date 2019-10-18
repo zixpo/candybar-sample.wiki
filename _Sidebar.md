@@ -7,6 +7,7 @@
 * [Setting up Colors](https://github.com/zixpo/candybar-sample/wiki/Setting-up-Colors)
 
 # Optional
+* [Wallpaper JSON](https://github.com/zixpo/candybar-sample/wiki/Wallpaper-JSON)
 * [Setting up Config JSON](https://github.com/zixpo/candybar-sample/wiki/Setting-up-Config-JSON)
 * [Dashboard Configurations](https://github.com/zixpo/candybar-sample/wiki/Dashboard-Configurations)
 * [Changing Font](https://github.com/zixpo/candybar-sample/wiki/Changing-Font)
@@ -15,7 +16,6 @@
 * [Excluding Certain Name Inside Icon Preview](https://github.com/zixpo/candybar-sample/wiki/Excluding-Certain-Name-Inside-Icon-Preview)
 * [Enabling OneSignal Notifications](https://github.com/zixpo/candybar-sample/wiki/Enabling-OneSignal-Notifications)
 * [Enabling InApp Purchases (Donations and Premium Requests)](https://github.com/zixpo/candybar-sample/wiki/Enabling-InApp-Purchases)
-* [Wallpaper JSON](https://github.com/zixpo/candybar-sample/wiki/Wallpaper-JSON)
 * [Changing Clock Images](https://github.com/zixpo/candybar-sample/wiki/Changing-Clock-Images)
 
 # Updating App (Follow Even First Time)

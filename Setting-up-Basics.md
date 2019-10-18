@@ -131,21 +131,3 @@ _Here an example_
 
 #### Using Config JSON
 See [this](https://github.com/zixpo/candybar-sample/wiki/Setting-up-Config-JSON). It is Optional.
-
-#### Splash Screen Text
-Copy and paste this
-```xml
-<string name="splash_screen_title">CandyBar Material Dashboard</string>
-```
-to `dashboard_configurations.xml`. Replace "CandyBar Material Dashboard" with your own text.
-
-_Here an example_
-
-```xml
-<string name="splash_screen_title">My Own Text</string>
-```
-
-If you don't want to show it, just set to empty.
-```xml
-<string name="splash_screen_title"></string>
-```

@@ -1,4 +1,5 @@
 #### [Updating Dashboard](https://github.com/zixpo/candybar-sample/wiki/Updating-Dashboard)
+#### [Migrating from old CandyBar](https://github.com/zixpo/candybar-sample/wiki/Migrating-from-old-CandyBar)
 
 # Necessary Parts
 * [Setting up Package](https://github.com/zixpo/candybar-sample/wiki/Setting-up-Package)

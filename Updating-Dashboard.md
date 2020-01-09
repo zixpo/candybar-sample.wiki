@@ -1,5 +1,5 @@
-## From `v3.5.0-beta.6.6` to `v3.5.0-beta.6.7`
-- Follow [this](https://github.com/zixpo/candybar-sample/commit/f3fc9783fdeb6db77664d0fb533d2944d3ccb1d4) commit.
+## From `v3.5.0-beta.6.5` to `v3.6.0`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/b7e32a64c8139b778ce22ff406c6b5491d86ca65) commit.
 - Do Gradle Sync, Clean Project.
 
 ## From `v3.5.0-beta.6.5` to `v3.5.0-beta.6.6`

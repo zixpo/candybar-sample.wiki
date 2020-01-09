@@ -10,7 +10,6 @@
 * `ic_launcher_holo.png` &#8594; Holo Launcher
 * `ic_launcher_holohd.png` &#8594; Holo Launcher HD
 * `ic_launcher_lawnchair` &#8594; Lawnchair Launcher
-* `ic_launcher_lawnchair_v2` &#8594; Lawnchair V2
 * `ic_launcher_lg.png` &#8594; LG Home
 * `ic_launcher_lucid.png` &#8594; Lucid Launcher
 * `ic_launcher_m.png` &#8594; M Launcher

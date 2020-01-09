@@ -77,6 +77,7 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `dev_email` &#8594; Email address that will be used to send icon request.
 * `request_email_subject` &#8594; Text which will be used as Regular Icon Request's Email Subject. Leave Empty to Use Default One.
 * `premium_request_email_subject` &#8594; Text which will be used as Premium Icon Request's Email Subject. Leave Empty to Use Default One.
+* `arctic_manager_api_key` &#8594; API key for Arctic Manager icon request. Set empty to disable Arctic Manager icon request. Know if you don't know what is [Arctic Manager](https://arcticmanager.com).
 
 #### Cloud Wallpapers
 * `wallpaper_json` &#8594; Wallpaper JSON link. You can see JSON Example [Here](https://github.com/zixpo/candybar-sources/blob/master/wallpapers.json). Already have different JSON? Read [Here](https://github.com/zixpo/candybar-sample/wiki/Wallpaper-JSON) to use different JSON structure. If your Icon Pack doesn't contains any wallpaper, just set to empty `<string name="wallpaper_json"></string>`. Wallpapers section in navigation drawer will not visible.
@@ -120,7 +121,7 @@ _Here an example_
 * `enable_donation` &#8594; `(true)` Enable and show donation in navigation drawer. `(false)` Disable and hide donation in navigation drawer. [See this also](https://github.com/zixpo/candybar-sample/wiki/Enabling-InApp-Purchases#Enabling-Donations)
 
 #### Playstore Check
-* `playstore_check_enabled` &#8594; `(true)` Checks if your App instaleed from Playstore or not. If Installed from Outside of Playstore it will close the app. `(false)` to Disable this.
+* `playstore_check_enabled` &#8594; `(true)` Checks if your App instaleed from Playstore or not. If installed from outside of playstore it will close the app. `(false)` to disable this.
 
 #### Intro Guides
 * `show_intro` &#8594; `(true)` Shows guide about how to use your app when user opens your app for first time. `(false)` Disable Showing Intro Guides.

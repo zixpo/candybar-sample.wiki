@@ -1,3 +1,12 @@
+## From `v3.6.0` to `v3.6.1`
+* Go to `app/build.gradle` or `build.gradle (Module : app)`
+* Find this line
+```gradle
+implementation 'com.github.zixpo:candybar:3.6.0'
+```
+* Change `3.6.0` to `3.6.1`
+* Do Gradle Sync.
+
 ## From `v3.5.0-beta.6.5` to `v3.6.0`
 - Follow [this](https://github.com/zixpo/candybar-sample/commit/b7e32a64c8139b778ce22ff406c6b5491d86ca65) commit.
 - Do Gradle Sync, Clean Project.

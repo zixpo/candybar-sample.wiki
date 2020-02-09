@@ -1,3 +1,7 @@
+## From `v3.6.1` to `v3.6.2`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/4907b5745d1c7d940c017ee50ebe5d7ef1696a5f) commit.
+- Do Gradle Sync, Clean Project.
+
 ## From `v3.6.0` to `v3.6.1`
 * Go to `app/build.gradle` or `build.gradle (Module : app)`
 * Find this line

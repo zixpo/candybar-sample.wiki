@@ -1,3 +1,7 @@
+## From `v3.6.2`/`v3.6.3` to `v3.7.0`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/3938f11f3e4a3c895815983b220b504a459b8460) commit.
+- Do Gradle sync.
+
 ## From `v3.6.1` to `v3.6.2`
 - Follow [this](https://github.com/zixpo/candybar-sample/commit/4907b5745d1c7d940c017ee50ebe5d7ef1696a5f) commit.
 - Do Gradle Sync, Clean Project.

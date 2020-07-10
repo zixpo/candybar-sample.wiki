@@ -15,6 +15,7 @@
 * `ic_launcher_m.png` &#8594; M Launcher
 * `ic_launcher_microsoft.png` &#8594; Microsoft Launcher
 * `ic_launcher_mini.png` &#8594; Mini Launcher
+* `ic_launcher_niagara` &#8594; Niagara Launcher
 * `ic_launcher_next.png` &#8594; Next Launcher
 * `ic_launcher_nougat.png` &#8594; Nougat Launcher
 * `ic_launcher_nova.png` &#8594; Nova Launcher
@@ -23,6 +24,7 @@
 * `ic_launcher_posidon` &#8594; Posidon Launcher
 * `ic_launcher_smart.png` &#8594; Smart Launcher
 * `ic_launcher_solo.png` &#8594; Solo Launcher
+* `ic_launcher_square` &#8594; Square Launcher
 * `ic_launcher_v.png` &#8594; V Launcher
 * `ic_launcher_zenui.png` &#8594; ZenUI Launcher
 * `ic_launcher_zero.png` &#8594; Zero Launcher

@@ -85,7 +85,6 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 **NOTE:** Your wallpaper format **MUST** be `*.jpeg` or `*.jpg`.
 
 * `enable_wallpaper_download` &#8594; `(true)` User able to download wallpaper. `(false)` User not able to download wallpaper, but user still able to apply wallpaper from dashboard.
-* `card_wallpaper_auto_generated_color` &#8594; `(true)` Wallpaper card background color will be generated automatically based on wallpaper vibrant color. `(false)` Wallpaper card background will remain white or dark grey depends on theme used, light or dark.
 * `wallpaper_show_name_author` &#8594; `(true)` Show name and author below wallpaper. `(false)` Hide name and author below wallpaper.
 
 #### About

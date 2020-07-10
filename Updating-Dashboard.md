@@ -2,6 +2,10 @@
 - Follow [this](https://github.com/zixpo/candybar-sample/commit/3938f11f3e4a3c895815983b220b504a459b8460) commit.
 - Do Gradle sync.
 
+## From `v3.6.2` to `v3.6.3`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/1f37c3c54c4b6ac9ffb0a4567eca13f08b6c1f8e) commit.
+- Do Gradle Sync, Clean Project.
+
 ## From `v3.6.1` to `v3.6.2`
 - Follow [this](https://github.com/zixpo/candybar-sample/commit/4907b5745d1c7d940c017ee50ebe5d7ef1696a5f) commit.
 - Do Gradle Sync, Clean Project.

@@ -1,5 +1,5 @@
 ## 1. Icon Pack Related
-Open `dashboard_icon_pack.xml` inside values folder.
+Open `dashboard_icon_pack.xml` inside the values folder.
 
 #### Icon Pack Name
 * `app_name`
@@ -29,7 +29,7 @@ Open `dashboard_icon_pack.xml` inside values folder.
 * `theme_preview2` &#8594; Preview image name without extension.
 
 ## 2. Dashboard Configurations
-Open `dashboard_configurations.xml` inside values folder, there will be a lot of options to configure the dashboard.
+Open `dashboard_configurations.xml` inside the values folder, there will be a lot of options to configure the dashboard.
 
 #### Theme
 * `use_dark_theme` &#8594; `(true)` Use dark theme as default theme. `(false)` Use light theme as default theme.
@@ -74,10 +74,11 @@ Open `dashboard_configurations.xml` inside values folder, there will be a lot of
 * `json_check_before_request` &#8594; `(true)` Checks JSON Provided in `config_json` Before Requesting Icons. You can Even Disable Requests from the JSON. [Learn More](https://github.com/zixpo/candybar-sample/wiki/Setting-up-Config-JSON). `(false)` Will not check Before Requesting Icon.
 * `enable_premium_request` &#8594; `(true)` Enable premium icon request, pay to request. `(false)` Disable premium icon request. [See this also](https://github.com/zixpo/candybar-sample/wiki/Enabling-InApp-Purchases#Enabling-Premium-Request)
 * `enable_non_mail_app_request` &#8594; `(true)` Your user can Request Icons Even Using Non-Mailing App. `(false)` User can Only Request Using Mailing App.
+* `hide_missing_app_count` &#8594; `(false)` If you want to hide missing app count in home page.
 * `dev_email` &#8594; Email address that will be used to send icon request.
 * `request_email_subject` &#8594; Text which will be used as Regular Icon Request's Email Subject. Leave Empty to Use Default One.
 * `premium_request_email_subject` &#8594; Text which will be used as Premium Icon Request's Email Subject. Leave Empty to Use Default One.
-* `arctic_manager_api_key` &#8594; API key for Arctic Manager icon request. Set empty to disable Arctic Manager icon request. Know if you don't know what is [Arctic Manager](https://arcticmanager.com).
+* `arctic_manager_api_key` &#8594; API key for Arctic Manager icon request. Set empty to disable the Arctic Manager icon request. Know if you don't know what is [Arctic Manager](https://arcticmanager.com).
 
 #### Cloud Wallpapers
 * `wallpaper_json` &#8594; Wallpaper JSON link. You can see JSON Example [Here](https://github.com/zixpo/candybar-sources/blob/master/wallpapers.json). Already have different JSON? Read [Here](https://github.com/zixpo/candybar-sample/wiki/Wallpaper-JSON) to use different JSON structure. If your Icon Pack doesn't contains any wallpaper, just set to empty `<string name="wallpaper_json"></string>`. Wallpapers section in navigation drawer will not visible.
@@ -120,10 +121,10 @@ _Here an example_
 * `enable_donation` &#8594; `(true)` Enable and show donation in navigation drawer. `(false)` Disable and hide donation in navigation drawer. [See this also](https://github.com/zixpo/candybar-sample/wiki/Enabling-InApp-Purchases#Enabling-Donations)
 
 #### Playstore Check
-* `playstore_check_enabled` &#8594; `(true)` Checks if your App instaleed from Playstore or not. If installed from outside of playstore it will close the app. `(false)` to disable this.
+* `playstore_check_enabled` &#8594; `(true)` Checks if your App installed from Playstore or not. If installed from outside of the play store it will close the app. `(false)` to disable this.
 
 #### Intro Guides
-* `show_intro` &#8594; `(true)` Shows guide about how to use your app when user opens your app for first time. `(false)` Disable Showing Intro Guides.
+* `show_intro` &#8594; `(true)` Shows guide about how to use your app when the user opens your app for the first time. `(false)` Disable Showing Intro Guides.
 
 #### Icons
 * `show_icon_name` &#8594; `(true)` Show icon name below icon. `(false)` Hide icon name below icon.

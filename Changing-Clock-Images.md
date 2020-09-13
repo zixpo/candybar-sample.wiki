@@ -1,4 +1,0 @@
-- Go to `app/arc/main/res/drawable-nodpi`
-- You can find images named `clock_bg.png`, `clock_hour.png`, `clock_minute.png`
-- Replace them with your images.
-- Done.

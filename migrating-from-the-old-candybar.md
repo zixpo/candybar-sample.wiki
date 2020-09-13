@@ -1,11 +1,14 @@
-I suggest you to set up the new dashboard from scratch.
+You should set the new CandyBar dashboard from scratch.
 
-Just copy these folders from old dashboard
-- `res/drawable-nodpi`
-- `res/mipmap-*`
-- `res/xml`
+After you've done setting up the new dashboard, you can continue with this guide.
 
-#### Migrating to new wallpaper JSON structure
+### Copying icons and appfilter.xml from old dashboard
+Just copy these folders from the old dashboard to new dashboard
+- `app/src/main/res/drawable-*`
+- `app/src/main/res/mipmap-*`
+- `app/src/main/res/xml`
+
+### Migrating to new wallpaper JSON structure
 The change is pretty simple.
 
 Old Format

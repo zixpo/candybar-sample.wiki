@@ -1,1 +1,1 @@
-Welcome to CandyBar Wiki. Use the Sidebar to get Started.
+Welcome to CandyBar Dashboard's Wiki. Use the Sidebar to get started.

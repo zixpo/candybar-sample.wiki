@@ -1,4 +1,4 @@
-This is the Default Wallpaper JSON Structure of CandyBar
+This is the default wallpaper JSON structure of CandyBar
 ```json
 [
   {
@@ -27,16 +27,17 @@ This is the Default Wallpaper JSON Structure of CandyBar
   }
 ]
 ```
-* `name`: Name of Wallpaper
-* `author`: Author of Wallpaper
-* `url`: Image URL of your Wallpaper, use **raw link**.
-* `thumbUrl`: Image URL of your wallpaper's thumbnail, use **raw link**.
+- `name`: Name of the wallpaper
+- `author`: Author of the wallpaper
+- `url`: Image URL of the Wallpaper, use **raw links**.
+- `thumbUrl`: Image URL of the wallpaper's thumbnail, use **raw links**.
 
 ### Changing JSON Structure
-1. Open `CandyBar.java` inside `apps\java\...\applications\`.
-2. Use `setWallpaperJsonStructure()` from `Configuration` to define your own json structure. Be careful, array name, name, author, url, and thumbUrl are **case sensitive**.
+1. Open `CandyBar.java` inside `apps/java/.../applications/`.
+2. Use `setWallpaperJsonStructure()` from `Configuration` to define your own JSON structure.
+   Be careful, array name, name, author, url, and thumbUrl are **case sensitive**.
 
-_Here an example_
+_Here's an example_
 
 ```java
 import candybar.lib.utils.JsonStructure;
@@ -48,13 +49,13 @@ public class CandyBar extends CandyBarApplication {
     public Configuration onInit() {
         Configuration configuration = new Configuration();
 
-        // This is Default JSON Structure
+        // This is the default JSON structure
         configuration.setWallpaperJsonStructure(
-                new JsonStructure.Builder(null)   //-->  Array's Name
-                        .name("name")             //-->  Wallpaper's Name
-                        .author("author")         //-->  Author's Name
+                new JsonStructure.Builder(null)   //-->  Wallpaper array's name
+                        .name("name")             //-->  Wallpaper's name
+                        .author("author")         //-->  Author's name
                         .url("url")               //-->  Wallpaper's URL
-                        .thumbUrl("thumbUrl")     //-->  Wallpaper's Thumbnail's URL
+                        .thumbUrl("thumbUrl")     //-->  Wallpaper's thumbnail's URL
                         .build());
 
         return configuration;
@@ -62,13 +63,16 @@ public class CandyBar extends CandyBarApplication {
 }
 ```
 
-**NOTE:** If you are following Default JSON structure, you don't need to add this.
+**NOTE:** If you are using the default JSON structure, you don't need to add this.
 
-### More Examples
-#### With Array Name
+### More examples
+**NOTE**: Comments are NOT SUPPORTED in JSON. I am using JavaScript syntax with comments for demonstration.
+If you are going to copy these, you have to remove the comments.
+
+#### With wallpaper array name
 ```javascript
 {
-  "wallpapers": [ //--> This is Array
+  "wallpapers": [ //--> This is the array name
     {
       "name": "Sample 1",
       "author": "Sample Maker",
@@ -87,7 +91,7 @@ public class CandyBar extends CandyBarApplication {
 The Configuration
 ```java
 configuration.setWallpaperJsonStructure(
-        new JsonStructure.Builder("wallpapers")   //--> Array Name Changed
+        new JsonStructure.Builder("wallpapers")   //--> Wallpaper array name changed
                 .name("name")
                 .author("author")
                 .url("url")
@@ -95,20 +99,20 @@ configuration.setWallpaperJsonStructure(
                 .build());
 ```
 
-#### With Different names and no thumnail
+#### With different names and no thumbnail
 ```javascript
 [
   {
     "name": "Sample 1",
     "creator": "Sample Maker",
     "link": "https://samplemaker.com/sample-1.jpg",  //--> Different url Name
-    //--> No Thumbnails
+    //--> No thumbnails
   },
   {
     "name": "Sample 2",
     "creator": "Sample Maker",
     "link": "https://samplemaker.com/sample-2.jpg",  //--> Different url Name
-    //--> No Thumbnails
+    //--> No thumbnails
   }
 ]
 ```
@@ -117,25 +121,25 @@ The Configuration
 configuration.setWallpaperJsonStructure(
         new JsonStructure.Builder(null)
                 .name("name")
-                .author("creator")     //--> Author's Name Changed
-                .url("link")           //--> Wallpaper's URL Name Changed
-                .thumbUrl(null)        //--> Wallpaper's Thumbnail's URL Name Changed
+                .author("creator")     //--> Author's name changed
+                .url("link")           //--> Wallpaper's URL name changed
+                .thumbUrl(null)        //--> Wallpaper's Thumbnail's URL name changed
                 .build());
 ```
 
-### The Bare Minimum Structure
+### The bare minimum structure
 ```javascript
 [
   {
-    //--> No Name
+    //--> No name
     "maker": "Sample Maker",
-    "src": "https://samplemaker.com/sample-1.jpg",  //--> Different url Name
+    "src": "https://samplemaker.com/sample-1.jpg",  //--> Different url name
     //--> No Thumbnails
   },
   {
-    //--> No Name
+    //--> No name
     "maker": "Sample Maker",
-    "src": "https://samplemaker.com/sample-2.jpg",  //--> Different url Name
+    "src": "https://samplemaker.com/sample-2.jpg",  //--> Different url name
     //--> No Thumbnails
   }
 ]
@@ -144,9 +148,9 @@ The Configuration
 ```java
 configuration.setWallpaperJsonStructure(
         new JsonStructure.Builder(null)
-                .name(null)          //--> No Name
-                .author("maker")     //--> Author's Name Changed
-                .url("src")          //--> Wallpaper's URL Name Changed
+                .name(null)          //--> No name
+                .author("maker")     //--> Author's name Changed
+                .url("src")          //--> Wallpaper's URL name Changed
                 .thumbUrl(null)
                 .build());
 ```

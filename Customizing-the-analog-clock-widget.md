@@ -1,0 +1,4 @@
+- Go to `app/src/main/res/drawable-nodpi`
+- You can find images named `clock_bg.png`, `clock_hour.png` and `clock_minute.png`
+- Replace them with your images of clock.
+- Done.

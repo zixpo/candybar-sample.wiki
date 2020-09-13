@@ -1,0 +1,150 @@
+## From `v3.7.3` to `v3.7.4`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/0bd5d101d7b8dcc446682b6262928f7a2ac1f84c) commit.
+- Sync Gradle.
+
+## From `v3.7.2` to `v3.7.3`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/6685ff786920fd30828c073e5ac0be29bda91d62) commit.
+- Sync Gradle.
+
+## From `v3.7.1` to `v3.7.2`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/6ded4f7f581947b2d134031c0333be2e525e0b3b) commit.
+- Sync Gradle.
+
+## From `v3.7.0` to `v3.7.1`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/a0952419b34da987962ca3e2aad28527b32ca51a) commit.
+- Sync Gradle.
+
+## From `v3.6.3` to `v3.7.0`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/3938f11f3e4a3c895815983b220b504a459b8460) commit.
+- Do Gradle sync.
+
+## From `v3.6.2` to `v3.6.3`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/1f37c3c54c4b6ac9ffb0a4567eca13f08b6c1f8e) commit.
+- Do Gradle Sync, Clean Project.
+
+## From `v3.6.1` to `v3.6.2`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/4907b5745d1c7d940c017ee50ebe5d7ef1696a5f) commit.
+- Do Gradle Sync, Clean Project.
+
+## From `v3.6.0` to `v3.6.1`
+* Go to `app/build.gradle` or `build.gradle (Module : app)`
+* Find this line
+```gradle
+implementation 'com.github.zixpo:candybar:3.6.0'
+```
+* Change `3.6.0` to `3.6.1`
+* Do Gradle Sync.
+
+## From `v3.5.0-beta.6.5` to `v3.6.0`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/b7e32a64c8139b778ce22ff406c6b5491d86ca65) commit.
+- Do Gradle Sync, Clean Project.
+
+## From `v3.5.0-beta.6.5` to `v3.5.0-beta.6.6`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/0f17bd75f7ecc85fa44269c1977584544eb137b0) commit.
+- Do Gradle Sync, Clean Project.
+
+## From `v3.5.0-beta.6.4` to `v3.5.0-beta.6.5`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/6a357f42226559d6cd2a2c5954698960a39ebf9f) commit.
+- Do Gradle Sync, Clean Project.
+
+## From `v3.5.0-beta.6.3` to `v3.5.0-beta.6.4`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/75e76136f57ca85cfda9b872783978a1e93cc3c4) commit.
+- Do Gradle Sync, Clean Project.
+
+## From v3.5.0-beta.6.1 to v3.5.0-beta.6.3
+### Change CandyBar Library Version
+* Go to `app/build.gradle` or `build.gradle(Module : app)`
+* Find this line
+```gradle
+implementation 'com.github.zixpo:candybar:v3.5.0-beta.6.1'
+```
+* Change `v3.5.0-beta.6.1` to `v3.5.0-beta.6.3`
+* Do Gradle Sync.
+
+### Add `launchers.xml`
+* Download [launchers.xml](https://raw.githubusercontent.com/zixpo/candybar-sample/master/app/src/main/res/values/launchers.xml) and paste it to `res/values`.
+
+## From v3.5.0-beta.6 to v3.5.0-beta.6.1
+### Change Gradle Versions
+* Go to `gradle/gradle-wraper.properties`
+* Replace `gradle-5.1.1-all.zip` with `gradle-5.4.1-all.zip`
+* Go to `build.gradle` or `build.gradle(Project : SomeName)`
+* Replace `classpath 'com.android.tools.build:gradle:3.4.2'` with `classpath 'com.android.tools.build:gradle:3.5.0'`.
+
+### Change CandyBar Library Version
+* Go to `app/build.gradle` or `build.gradle(Module : app)`
+* Find this line
+```gradle
+implementation 'com.github.zixpo:candybar:v3.5.0-beta.6'
+```
+* Change `v3.5.0-beta.6` to `v3.5.0-beta.6.1`
+* Do Gradle Sync.
+
+## From v3.5.0-b5 to v3.5.0-beta.6
+### Changes in `build.gradle`
+* Go to `app/build.gradle` or `build.gradle(Module : app)`
+* Find this line
+```gradle
+implementation 'com.github.zixpo:candybar:v3.5.0-b5'
+```
+* Change `v3.5.0-b5` to `v3.5.0-beta.6`
+* Remove these lines
+```gradle
+implementation 'androidx.annotation:annotation:1.0.0'
+implementation 'androidx.appcompat:appcompat:1.0.0'
+implementation 'com.google.android.apps.muzei:muzei-api:2.0'
+```
+* Find this line
+```gradle
+implementation 'com.onesignal:OneSignal:3.9.1'
+```
+* Change it to
+```gradle
+implementation 'com.onesignal:OneSignal:3.10.7'
+```
+* Do Gradle Sync.
+
+### Changes in `AndroidManifest.xml`
+* Replace Your `AndroidManifest.xml` with [this](https://raw.githubusercontent.com/zixpo/candybar-sample/master/app/src/main/AndroidManifest.xml)
+* Find `com.candybar.sample` and replace it with your app's Package Name.
+
+### Remove `MuzeiActivity`
+* Find `MuzeiActivity.java` and Delete it. It is probably in `app/src/main/java/.../activities/MuzeiActivity.java` or `app/java/.../activities/MuzeiActivity.java`.
+
+### Add New Java Files
+* Download [MuzeiService.java](https://raw.githubusercontent.com/zixpo/candybar-sample/master/app/src/main/java/com/candybar/sample/services/MuzeiService.java) and [ClockWidget.java](https://raw.githubusercontent.com/zixpo/candybar-sample/master/app/src/main/java/com/candybar/sample/services/ClockWidget.java) to a folder. Copy these two files and go to `app/src/main/java/.../services` and Paste these. Open these two files and replace `com.candybar.sample` with your app's package name.
+* Download [shortcut.xml](https://raw.githubusercontent.com/zixpo/candybar-sample/master/app/src/main/res/xml/shortcuts.xml) and Paste it to `app/src/main/res/xml/shortcut.xml`. Replace `com.candybar.sample` with your app's package name.
+
+### Changes in `dashboard_configurations.xml`
+* Go to `dashboard_configuration.xml`
+* There are New Configs, You've to add them manually. All configs are inside of `<resources></resources>`, So you've to add these new Configurations inside of this.
+* Go to line before `</resources>` and add these lines (Simply Copy and Paste them)
+
+```xml
+<!-- If you set it to true, your user can even choose non-mailing app for requesting Icons -->
+<bool name="enable_non_mail_app_request">false</bool>
+
+<!-- Icon Request Email Subject. Leave Empty to Use Deafult Subject. -->
+<string name="request_email_subject"></string>
+<string name="premium_request_email_subject"></string>
+
+<!-- CandyBar Config JSON Link -->
+<string name="config_json_link"></string>
+
+<!-- Closes app if installed outside of Playstore -->
+<bool name="playstore_check_enabled">false</bool>
+
+<!-- Enable Check for Update -->
+<bool name="enable_check_update">true</bool>
+
+<!-- Enable JSON Data check before Requesting Icons -->
+<bool name="json_check_before_request">true</bool>
+
+<!-- Show Intro Guides on First Run -->
+<bool name="show_intro">false</bool>
+```
+* Remove this line (Because CandyBar Now Checks for Update from `config_json`)
+
+```xml
+<string name="update_json_link"></string>
+```

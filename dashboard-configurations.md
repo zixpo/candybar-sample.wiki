@@ -49,7 +49,7 @@ public class CandyBar extends CandyBarApplication {
 - `setDashboardThemingEnabled(boolean)`: Enable or disable dashboard theme, if disabled user not be able to change dashboard theme from settings.
 - `setWallpaperGridPreviewQuality(int)`: Set wallpaper grid thumbnail preview quality
 - `setCrashReportEnabled(boolean)`: Enable or disable crash report
-- `setWallpaperJsonStructure(JsonStructure)`: Use different json structure for cloud wallpapers, read [here](./Wallpaper-JSON.md) for more info.
+- `setWallpaperJsonStructure(JsonStructure)`: Use different json structure for cloud wallpapers, read [here](./wallpaper-json) for more info.
 - `setColoredApplyCard(boolean)`: Enable or disable auto generated color for launchers card.
 - `setOtherApps(OtherApp[])`: Show more apps inside a dialog, see [here](#show-more-apps) for more info.
 

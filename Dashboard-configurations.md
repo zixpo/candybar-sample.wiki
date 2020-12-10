@@ -52,6 +52,7 @@ public class CandyBar extends CandyBarApplication {
 - `setWallpaperJsonStructure(JsonStructure)`: Use different json structure for cloud wallpapers, read [here](./Wallpaper-JSON) for more info.
 - `setColoredApplyCard(boolean)`: Enable or disable auto generated color for launchers card.
 - `setOtherApps(OtherApp[])`: Show more apps inside a dialog, see [here](#show-more-apps) for more info.
+- `setEmailBodyGenerator(Configuration.EmailBodyGenerator)`: Set custom generator for generating email bodies.
 
 ## What is default configuration?
 By calling
@@ -158,4 +159,40 @@ options.setTapIntroEnabled(true);
 
 // Don't forget to pass it to configuration
 configuration.setShadowEnabled(options);
+```
+
+## Custom email body generator
+Example Java file with a custom email body generator.
+
+`CandyBar.java`
+```java
+package com.candybar.sample.applications;
+
+import androidx.annotation.NonNull;
+
+import candybar.lib.applications.CandyBarApplication;
+import candybar.lib.items.Request;
+
+public class CandyBar extends CandyBarApplication {
+    
+    @NonNull
+    @Override
+    public Configuration onInit() {
+        Configuration configuration = new Configuration();
+
+        configuration.setEmailBodyGenerator(requests -> {
+            StringBuilder emailBody = new StringBuilder();
+            
+            for (Request request : requests) {
+                emailBody.append("Name: ").append(request.getName()).append("\n");
+                emailBody.append("Package Name: ").append(request.getPackageName()).append("\n");
+                emailBody.append("\n\n");
+            }
+            
+            return emailBody.toString();
+        });
+
+        return configuration;
+    }
+}
 ```

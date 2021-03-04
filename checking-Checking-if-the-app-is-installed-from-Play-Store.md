@@ -1,1 +1,1 @@
-Hbbj
+You can check if app is installed on playstore by going on playstore console. Click on your app and go to dashboard you should see option to view your app on playstore or you can simply just search it on playstore however it won't show up on search if your app was just approved (after review) it can take 3 days for it to appear but you should be able to view it by using playstore console method. 

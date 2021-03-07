@@ -1,13 +1,13 @@
 Open `app/src/main/res/values/colors.xml`.
 
 <p align="center">
-  <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5RmRValRYajhFRU0" width="220" align="middle"/>
-  <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5SlI2aldMenVqYnM" width="220" align="middle"/>
-  <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5R01hT2NoNDNJaUU" width="220" align="middle"/>
-  <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5QUpOZmpPUURoQkk" width="220" align="middle"/>
-  <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5aUp6b29lSHk2YVE" width="220" align="middle"/>
-  <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5RkFZbmxrSERQQkE" width="220" align="middle"/>
-  <img src="https://drive.google.com/uc?id=0B0f4ypHfNKm5c0p3Vkxubm94WDQ" width="440" align="middle"/>
+  <img src="https://i.imgur.com/0GIwOlP.jpg" width="220" align="middle"/>
+  <img src="https://i.imgur.com/pDE4uWA.jpg" width="220" align="middle"/>
+  <img src="https://i.imgur.com/HLjsoY3.jpg" width="220" align="middle"/>
+  <img src="https://i.imgur.com/A9bu4oe.jpg" width="220" align="middle"/>
+  <img src="https://i.imgur.com/aHmZXrg.jpg" width="220" align="middle"/>
+  <img src="https://i.imgur.com/oYWcqSs.jpg" width="220" align="middle"/>
+  <img src="https://i.imgur.com/XTnL1NO.jpg" width="440" align="middle"/>
 </p>
 
 - `colorPrimary`: **2**, **10**

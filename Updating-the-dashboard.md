@@ -1,3 +1,17 @@
+## From `v3.10.1` to `v3.11.0`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/7e2be899b9c5c7ccac9cba4392ed017beeaa8281) commit.
+- Sync Gradle.
+
+***!! NOTE !!***
+This version has a lot of changes.
+- Font source, Theme, and Colors have changed.
+- Fonts have been moved
+  - `assets/Font-Bold.ttf` -> `res/font/bold.ttf`
+  - `assets/Font-Regular.ttf` -> `res/font/regular.ttf`
+  - `assets/Font-Medium.ttf` -> `res/font/medium.ttf`
+- If you are using modified styles (`styles.xml`) then you may need to do some refactorings, see the new file ([`themes.xml`](https://github.com/zixpo/candybar/blob/main/library/src/main/res/values/themes.xml))
+- Referencing existing theme colors is no longer allowed in `colors.xml` for existing theme colors. Check the [header comment](https://github.com/zixpo/candybar-sample/blob/main/app/src/main/res/values/colors.xml#L4-L20) for more information.
+
 ## From `v3.10.0` to `v3.10.1`
 - Follow [this](https://github.com/zixpo/candybar-sample/commit/35b6b81e224a6cab5c51b10e396d1751a3280ba5) commit.
 - Sync Gradle.

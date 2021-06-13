@@ -1,5 +1,5 @@
-- Go to `app/src/main/assets/fonts`
+- Go to `app/src/main/res/font`
 - Replace the following fonts with your fonts
-  - `Font-Bold.ttf`: Bold font
-  - `Font-Medium.ttf`: Medium font
-  - `Font-Regular.ttf`: Default font
+  - `bold.ttf`: Bold font
+  - `medium.ttf`: Medium font
+  - `regular.ttf`: Default font

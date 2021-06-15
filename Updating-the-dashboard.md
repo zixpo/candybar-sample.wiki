@@ -1,3 +1,7 @@
+## From `v3.11.1` to `v3.11.2`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/05a05ebc63ace0b25b7ea2b8e3ce62289127ecb5) commit.
+- Sync Gradle.
+
 ## From `v3.11.0` to `v3.11.1`
 - Follow [this](https://github.com/zixpo/candybar-sample/commit/8911173d1d6fc76bdf6277ea5f7b59187882f19c) commit.
 - Sync Gradle.

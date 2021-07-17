@@ -24,6 +24,5 @@
 - [Changing the app's version](./Changing-the-app's-version)
 
 # Tips and Tricks
-- [Creating OneSignal app](./Creating-OneSignal-app)
 - [Finding mistakes in JSON](./Finding-mistakes-in-JSON)
 - [Checking if the app is installed from Play Store](./Checking-if-the-app-is-installed-from-Play-Store)

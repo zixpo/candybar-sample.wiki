@@ -1,23 +1,23 @@
-OneSignal can be used to see how much people are using your app. Let's Fire up OneSignal in Your App.
+OneSignal can be used to send your users notifications.
 
 ### 1. Getting OneSignal App ID
-* First Follow [How to Create OneSignal App](https://github.com/zixpo/candybar-sample/wiki/Creating-OneSignal-App).
-* Now go to your app in OneSignal Dashboard.
-* Open Settings
-* Switch to "Keys & IDs" Tab
-* Copy Your OneSignal App ID
+* First create an OneSignal app
+* Now open your app in OneSignal dashboard
+* Open settings
+* Switch to `Keys & IDs` tab
+* Copy your OneSignal app ID
 
 ### 2. Setting Up in Your App
 #### Setting Up `build.gradle`
 * Open Your App's `build.gradle` (`app/build.gradle` or `build.gradle(Module : app)`)
-* Remove `/*` and `*/` in Line `2` and in Line `12`
-* Remove `/*` and `*/` in Line `41` and in Line `46`
-* Go to Line `43`, You can Find Something Like this
+* Remove `/*` and `*/` in line `2` and in line `12`
+* Remove `/*` and `*/` in line `31` and in line `35`
+* Go to Line `32`, You can find something like this
 ```gradle
 onesignal_app_id: "ONESIGNAL APP ID"
 ```
 * Replace `ONESIGNAL APP ID` with your OneSignal app ID we just retrieved
-* Go to Line `79` you can find `//implementation`, replace it with `implementation`
+* Go to line `79` you can find `//implementation`, replace it with `implementation`
 
 #### Setting Up `CandyBar.java`
 * Open `app/src/main/java/.../applications/CandyBar.java`

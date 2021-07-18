@@ -18,6 +18,7 @@
 - [Enabling OneSignal notifications](./Enabling-OneSignal-notifications)
 - [Enabling InApp purchases (donations and premium requests)](./Enabling-InApp-purchases)
 - [Customizing the analog clock widget](./Customizing-the-analog-clock-widget)
+- [Enabling Kustom presets](./Enabling-Kustom-presets.md)
 
 # Updating App (Follow even the first time)
 - [Setting up the changelog](./Setting-up-the-changelog)

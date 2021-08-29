@@ -1,27 +1,23 @@
 OneSignal can be used to send your users notifications.
 
 ### 1. Getting OneSignal App ID
-* First create an OneSignal app
-* Now open your app in OneSignal dashboard
+* First create a OneSignal app
+* Now open your app in the OneSignal dashboard
 * Open settings
 * Switch to `Keys & IDs` tab
-* Copy your OneSignal app ID
+* Copy your OneSignal App ID
 
-### 2. Setting Up in Your App
-#### Setting Up `build.gradle`
-* Open Your App's `build.gradle` (`app/build.gradle` or `build.gradle(Module : app)`)
-* Remove `/*` and `*/` in line `2` and in line `12`
-* Remove `/*` and `*/` in line `31` and in line `35`
-* Go to Line `32`, You can find something like this
-```gradle
-onesignal_app_id: "ONESIGNAL APP ID"
-```
-* Replace `ONESIGNAL APP ID` with your OneSignal app ID we just retrieved
-* Go to line `79` you can find `//implementation`, replace it with `implementation`
+### 2. Setting up your app
+#### Setting up `build.gradle`
+* Open your app's `build.gradle` (`app/build.gradle` or `build.gradle(Module : app)`)
+* Remove `/*` and `*/` in line `2` and line `12`
+* Go to line `63`, you can find `//implementation`, remove `//` (double slash)
 
-#### Setting Up `CandyBar.java`
+#### Setting up `CandyBar.java`
 * Open `app/src/main/java/.../applications/CandyBar.java`
-* Go to Line `6` and replace `//import com.onesignal.OneSignal;` with `import com.onesignal.OneSignal;`
-* Go to Line `13` and `24` and Remove `/*` and `*/`
-* Do Gradle Sync
-* Done.
+* Go to line `6` and you will find `//import`, remove `//` (double slash)
+* Go to line `13` and `22` and remove `/*` and `*/`
+* On line 20, replace `YOUR_ONESIGNAL_APP_ID_HERE` with your OneSignal App ID
+* Do Gradle sync
+
+OneSignal notification is now enabled in your app. Go and send some notifications ;)

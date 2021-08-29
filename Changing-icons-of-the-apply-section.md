@@ -9,6 +9,7 @@
 - `ic_launcher_go.png`: GO Launcher
 - `ic_launcher_holo.png`: Holo Launcher
 - `ic_launcher_holohd.png`: Holo Launcher HD
+- `ic_launcher_hyperion.png`: Hyperion Launcher
 - `ic_launcher_lawnchair`: Lawnchair Launcher
 - `ic_launcher_lg.png`: LG Home
 - `ic_launcher_lucid.png`: Lucid Launcher

@@ -1,3 +1,7 @@
+## From `v3.12.0` to `v3.12.1`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/6f85d52a6be9296adfaac5a8ea30253c602d8797) commit.
+- Sync Gradle.
+
 ## From `v3.11.7` to `v3.12.0`
 **NOTE: This version only works with the latest Android Studio. You have to also update Java to version 11 if you are using a manual
 installation of Java and not the built-in one.**

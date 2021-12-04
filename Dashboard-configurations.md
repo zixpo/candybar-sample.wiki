@@ -1,9 +1,9 @@
 ## Dashboard configurations
-
 This configuration is optional. These configurations change the behavior of the dashboard.
+These include some advanced functionalities.
 
 ### What is dashboard configuration?
-Basically it provides some extra options, but it must be configured programmatically.
+It provides some extra options, but it must be configured programmatically.
 
 ## How to configure it?
 1. Open `CandyBar.java` inside `app/src/main/java/your/package/name/application` then you will see something like this,
@@ -24,7 +24,7 @@ public class CandyBar extends CandyBarApplication {
   }
 }
 ```
-1. Currently you are using default configuration, you can customize it based on your needs.
+1. Currently you are using the default configuration, you can customize it based on your needs.
    These are available customization options,
 - `setGenerateAppFilter(boolean)`: Generate `appfilter.xml` when building icon request
 - `setGenerateAppMap(boolean)`: Generate `appmap.xml` when building icon request
@@ -46,15 +46,16 @@ public class CandyBar extends CandyBarApplication {
 - `setCategoryForTabAllIcons(String[])`: Set which category will be included inside all icons tab, default all categories will be included.
 - `setShadowEnabled(boolean)`: Enable or disable shadow
 - `setShadowEnabled(ShadowOptions)`: Use options for shadow, see [here](#shadow-options) for more info.
-- `setDashboardThemingEnabled(boolean)`: Enable or disable dashboard theme, if disabled user not be able to change dashboard theme from settings.
+- `setDashboardThemingEnabled(boolean)`: Enable or disable dashboard theme. If disabled users would not be able to change dashboard theme from settings.
 - `setWallpaperGridPreviewQuality(int)`: Set wallpaper grid thumbnail preview quality
 - `setCrashReportEnabled(boolean)`: Enable or disable crash report
 - `setWallpaperJsonStructure(JsonStructure)`: Use different json structure for cloud wallpapers, read [here](./Wallpaper-JSON) for more info.
 - `setColoredApplyCard(boolean)`: Enable or disable auto generated color for launchers card.
 - `setOtherApps(OtherApp[])`: Show more apps inside a dialog, see [here](#show-more-apps) for more info.
 - `setEmailBodyGenerator(Configuration.EmailBodyGenerator)`: Set custom generator for generating email bodies.
+- `setDonationLinks(DonationLink[])`: Show donation links instead of Play Store In-App purchases.
 
-## What is default configuration?
+## What is the default configuration?
 By calling
 ```java
 Configuration configuration = new Configuration();
@@ -88,7 +89,7 @@ configuration.setColoredApplyCard(true);
 So if you are not going to change the default configuration, you don't need to add it.
 
 ## Still confused?
-Here a sample configuration
+Here is a sample configuration
 ```java
 public class CandyBar extends CandyBarApplication {
 
@@ -121,7 +122,7 @@ public class CandyBar extends CandyBarApplication {
 ```
 
 ## Show More Apps
-You can show more apps inside a dialog that will shown when user press more apps card in home section.
+You can show more apps inside a dialog that will show when the users press more apps cards in the home section.
 ```java
 Configuration configuration = new Configuration();
 ...
@@ -140,6 +141,29 @@ OtherApp[] otherApps = new OtherApp[] {
                 "https://play.google.com/store/apps/details?id=com.material.dashboard.candybar.demo")
 };
 configuration.setOtherApps(otherApps);
+```
+
+## Donation Links
+By default, the dashboard uses the Play Store In-App purchases for donation. But instead of this, you can also show a dialog
+with links to other donation options (like links to Ko-fi, PayPal, etc.). Here's how you would do it
+```java
+Configuration configuration = new Configuration();
+...
+DonationLink[] donationLinks= new DonationLink[] {
+        new DonationLink(
+                // You can use png file (without extension) inside drawable-nodpi folder or url
+                "icon",
+                "Title",
+                "Description",
+                "http://www.url.com"),
+        new DonationLink(
+                // You can use png file (without extension) inside drawable-nodpi folder or url
+                "ko_fi",
+                "Ko-fi",
+                "Donate me on Ko-fi",
+                "https://ko-fi.com/someuser")
+};
+configuration.setDonationLinks(donationLinks);
 ```
 
 ## Shadow Options

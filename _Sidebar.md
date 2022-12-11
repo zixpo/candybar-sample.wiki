@@ -1,5 +1,5 @@
-#### [Updating the dashboard](./Updating-the-dashboard)
-#### [Migrating from the old CandyBar](./Migrating-from-the-old-CandyBar)
+- [Updating the dashboard](./Updating-the-dashboard)
+- [Migrating from the old CandyBar](./Migrating-from-the-old-CandyBar)
 
 # Necessary Parts
 - [Setting up the package](./Setting-up-the-package)

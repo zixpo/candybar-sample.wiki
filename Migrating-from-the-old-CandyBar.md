@@ -1,4 +1,4 @@
-You should set the new CandyBar dashboard from scratch.
+It's recommended that you set up the new dashboard.
 
 After you've done setting up the new dashboard, you can continue with this guide.
 
@@ -8,10 +8,12 @@ Just copy these folders from the old dashboard to new dashboard
 - `app/src/main/res/mipmap-*`
 - `app/src/main/res/xml`
 
-### Migrating to new wallpaper JSON structure
+Also copy your `appfilter.xml` and `drawable.xml` to `app/src/main/assets`
+
+### Migrating to the new wallpaper JSON structure
 The change is pretty simple.
 
-Old Format
+Suppose this is the JSON in old format
 ```json
 {
   "Wallpapers": [
@@ -26,24 +28,12 @@ Old Format
       "author": "Alexandra Kikot",
       "url": "https://images.unsplash.com/photo-1564750497011-ead0ce4b9448?ixlib=rb-1.2.1&q=80",
       "thumbUrl": "https://images.unsplash.com/photo-1564750497011-ead0ce4b9448?ixlib=rb-1.2.1&q=80&w=200"
-    },
-    {
-      "name": "Coral Coast",
-      "author": "Seaside Feel",
-      "url": "https://images.unsplash.com/photo-1564639566047-dc4a1b86a90f?ixlib=rb-1.2.1&q=80",
-      "thumbUrl": "https://images.unsplash.com/photo-1564639566047-dc4a1b86a90f?ixlib=rb-1.2.1&q=80&w=200"
-    },
-    {
-      "name": "Duotone Dahlias",
-      "author": "Annie Spratt",
-      "url": "https://images.unsplash.com/photo-1513682322455-ea8b2d81d418?ixlib=rb-1.2.1&q=80",
-      "thumbUrl": "https://images.unsplash.com/photo-1513682322455-ea8b2d81d418?ixlib=rb-1.2.1&q=80&w=200"
     }
   ]
 }
 ```
 
-New Format
+then our new JSON would look like this
 ```json
 [
   {
@@ -57,23 +47,11 @@ New Format
     "author": "Alexandra Kikot",
     "url": "https://images.unsplash.com/photo-1564750497011-ead0ce4b9448?ixlib=rb-1.2.1&q=80",
     "thumbUrl": "https://images.unsplash.com/photo-1564750497011-ead0ce4b9448?ixlib=rb-1.2.1&q=80&w=200"
-  },
-  {
-    "name": "Coral Coast",
-    "author": "Seaside Feel",
-    "url": "https://images.unsplash.com/photo-1564639566047-dc4a1b86a90f?ixlib=rb-1.2.1&q=80",
-    "thumbUrl": "https://images.unsplash.com/photo-1564639566047-dc4a1b86a90f?ixlib=rb-1.2.1&q=80&w=200"
-  },
-  {
-    "name": "Duotone Dahlias",
-    "author": "Annie Spratt",
-    "url": "https://images.unsplash.com/photo-1513682322455-ea8b2d81d418?ixlib=rb-1.2.1&q=80",
-    "thumbUrl": "https://images.unsplash.com/photo-1513682322455-ea8b2d81d418?ixlib=rb-1.2.1&q=80&w=200"
   }
 ]
 ```
 
-Difference View
+These are the changes
 ```diff
 - {
 -   "Wallpapers": [
@@ -89,22 +67,9 @@ Difference View
       "author": "Alexandra Kikot",
       "url": "https://images.unsplash.com/photo-1564750497011-ead0ce4b9448?ixlib=rb-1.2.1&q=80",
       "thumbUrl": "https://images.unsplash.com/photo-1564750497011-ead0ce4b9448?ixlib=rb-1.2.1&q=80&w=200"
-    },
-    {
-      "name": "Coral Coast",
-      "author": "Seaside Feel",
-      "url": "https://images.unsplash.com/photo-1564639566047-dc4a1b86a90f?ixlib=rb-1.2.1&q=80",
-      "thumbUrl": "https://images.unsplash.com/photo-1564639566047-dc4a1b86a90f?ixlib=rb-1.2.1&q=80&w=200"
-    },
-    {
-      "name": "Duotone Dahlias",
-      "author": "Annie Spratt",
-      "url": "https://images.unsplash.com/photo-1513682322455-ea8b2d81d418?ixlib=rb-1.2.1&q=80",
-      "thumbUrl": "https://images.unsplash.com/photo-1513682322455-ea8b2d81d418?ixlib=rb-1.2.1&q=80&w=200"
     }
   ]
 - }
 ```
-It's that easy.
 
-You've to do just these things to migrate to new CandyBar.
+Now you're good to go with the new CandyBar.

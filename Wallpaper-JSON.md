@@ -66,7 +66,7 @@ public class CandyBar extends CandyBarApplication {
 **NOTE:** If you are using the default JSON structure, you don't need to add this.
 
 ### More examples
-**NOTE**: Comments are NOT SUPPORTED in JSON. I am using JavaScript syntax with comments for demonstration.
+**NOTE**: Comments are **NOT SUPPORTED** in JSON. I am using JavaScript syntax with comments for ***demonstration***.
 If you are going to copy these, you have to remove the comments.
 
 #### With wallpaper array name

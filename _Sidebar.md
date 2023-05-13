@@ -7,10 +7,14 @@
 - [Setting up the basics](./Setting-up-the-basics)
 - [Setting up theme colors](./Setting-up-theme-colors)
 
-# Optional
+# Updating App (Follow even the first time)
+- [Setting up the changelog](./Setting-up-the-changelog)
+- [Changing the app's version](./Changing-the-app's-version)
+
+# Extra
 - [Wallpaper JSON](./Wallpaper-JSON)
 - [Setting up the Config JSON](./Setting-up-the-config-json)
-- [Dashboard configurations](./Dashboard-configurations)
+- [Advanced Dashboard configurations](./Advanced-dashboard-configurations.md)
 - [Changing fonts](./Changing-fonts)
 - [Changing navigation drawer icons](./Changing-navigation-drawer-icons)
 - [Changing icons of the apply section](./Changing-icons-of-the-apply-section)
@@ -20,10 +24,5 @@
 - [Customizing the analog clock widget](./Customizing-the-analog-clock-widget)
 - [Enabling Kustom presets](./Enabling-Kustom-presets)
 
-# Updating App (Follow even the first time)
-- [Setting up the changelog](./Setting-up-the-changelog)
-- [Changing the app's version](./Changing-the-app's-version)
-
 # Tips and Tricks
 - [Finding mistakes in JSON](./Finding-mistakes-in-JSON)
-- [Checking if the app is installed from Play Store](./Checking-if-the-app-is-installed-from-Play-Store)

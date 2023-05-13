@@ -8,8 +8,8 @@ CandyBar supports Kustom presets, but it cannot preview them in the dashboard ye
             android:authorities="${applicationId}.kustom.provider"
   ```
 * Uncomment the `provider` block (remove `<!--` and `-->`)
-* Now also remove the `actions` that you don't want. Like if your app is only providing
-  Kustom widgets, you would remove the other unnecessary actions, like
+* Now also remove the `actions` that you don't want. For example, if your app is only providing
+  Kustom widgets, you would remove the other unnecessary actions, like this
   ```xml
   <intent-filter>
       <!-- We will keep this -->
@@ -25,7 +25,7 @@ CandyBar supports Kustom presets, but it cannot preview them in the dashboard ye
       <action android:name="org.kustom.provider.KOMPONENTS" />
   </intent-filter>
   ```
-* Now Kustom support is enabled
+* Kustom support is now enabled
 
 ### Adding Kustom presets (widgets, wallpapers, lockscreens and komponents)
 * First of all export your preset from the respective Kustom app
@@ -34,6 +34,6 @@ CandyBar supports Kustom presets, but it cannot preview them in the dashboard ye
 * Now copy the preset that you have exported and put it in `app/src/main/assets/<presetType>`,
   here `<presetType>` is the preset type (like `widgets` for widgets)
   Example - If you have a widget, you would copy it and paste is to `app/src/main/assets/widgets`,
-  and in the same way for wallpapers you would put it in `app/src/main/assets/komponents`.
+  and in the same way for wallpapers you would put it in `app/src/main/assets/wallpapers`.
 
-Also check `<!-- CONFIG: KUSTOM -->` part of `dashboard_configurations.xml` for modifying pack description and name.
+Also check out `<!-- CONFIG: KUSTOM -->` part of `dashboard_configurations.xml` for modifying pack description and name.

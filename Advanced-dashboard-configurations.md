@@ -41,7 +41,7 @@ These configurations control the appearance of the app
 - `setDashboardThemingEnabled(boolean)`: Enable or disable dashboard theme. If disabled users would not be able to change dashboard theme from settings
 - `setWallpaperGridPreviewQuality(int)`: Set wallpaper grid thumbnail preview quality
 - `setColoredApplyCard(boolean)`: Enable or disable auto generated color for launchers card
-## Behavior
+### Behavior
 These configuration control the behavior of the app
 - `setAutomaticIconsCountEnabled(boolean)`: Enable or disable automatic icons counting
 - `setCustomIconsCount(int)`: Set custom number for icons count

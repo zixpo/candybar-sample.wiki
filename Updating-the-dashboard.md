@@ -7,6 +7,7 @@
 - Sync Gradle.
 
 ## From `v3.17.0` to `v3.17.1`
+- Update Android Studio to Flamingo (2022.2.1)
 - Follow [this](https://github.com/zixpo/candybar-sample/commit/747ec39ffc2b91438dbfe278ea90995dd52c5ec1) commit.
 - Sync Gradle.
 

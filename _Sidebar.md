@@ -14,7 +14,7 @@
 # Extra
 - [Wallpaper JSON](./Wallpaper-JSON)
 - [Setting up the Config JSON](./Setting-up-the-config-json)
-- [Advanced Dashboard configurations](./Advanced-dashboard-configurations.md)
+- [Advanced Dashboard configurations](./Advanced-dashboard-configurations)
 - [Changing fonts](./Changing-fonts)
 - [Changing navigation drawer icons](./Changing-navigation-drawer-icons)
 - [Changing icons of the apply section](./Changing-icons-of-the-apply-section)

@@ -2,7 +2,7 @@
 ```gradle
 implementation 'com.github.zixpo:candybar:<version>'
 ```
-and replace the `<version>` with the latest version, ok?
+and replace the `<version>` with the latest version, ok? Good.
 
 ## From `v3.18.0` to `v3.18.3`
 - Just update the version

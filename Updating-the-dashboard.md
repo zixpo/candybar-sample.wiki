@@ -1,6 +1,11 @@
-## From `v3.18.0` to `v3.18.2`
-- Follow [this](https://github.com/zixpo/candybar-sample/commit/23cbb164fe93786bbea23510d05bf2d08c86d4ce) commit.
-- Sync Gradle.
+**NOTE**: Whenever I say, just update the version, it means go to `build.gradle (app)` and find line that looks like
+```gradle
+implementation 'com.github.zixpo:candybar:<version>'
+```
+and replace the `<version>` with the latest version, ok?
+
+## From `v3.18.0` to `v3.18.3`
+- Just update the version
 
 ## From `v3.17.5` to `v3.18.0`
 - Follow [this](https://github.com/zixpo/candybar-sample/commit/d90e27a2a336fecc61895e25d6a7555e93caf805) commit.

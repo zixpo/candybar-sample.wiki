@@ -1,8 +1,12 @@
-**NOTE**: Whenever I say, just update the version, it means go to `build.gradle (app)` and find line that looks like
+**NOTE**: Whenever I say, just update the version, it means go to `build.gradle (app)` and find the line that looks like
 ```gradle
 implementation 'com.github.zixpo:candybar:<version>'
 ```
 and replace the `<version>` with the latest version, ok? Good.
+
+## From `v3.18.3` to `v3.18.4`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/8f8517b31167cfaf72214b95c2f7090599517215) commit.
+- Sync Gradle.
 
 ## From `v3.18.0` to `v3.18.3`
 - Just update the version

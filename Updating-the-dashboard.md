@@ -9,7 +9,7 @@ and replace the `<version>` with the latest version, ok? Good.
 - Sync Gradle
 
 Other Changes:
-- Themes have changed. Check [theme setup guide](./Setting-up-theme-colors.md).
+- Themes have changed. Check [theme setup guide](./Setting-up-theme-colors).
 - Splash screen icon size has changed. Make it 576x576 and place it inside of `drawable-nodpi`
 
 ## From `v3.18.3` to `v3.18.4`

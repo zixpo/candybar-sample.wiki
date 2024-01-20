@@ -11,5 +11,6 @@ The following list describes it better
 
 ## Splash Screen Icon
 - Make an image file named `ic_splash_screen.png` and paste it
-  to `app/src/main/res/drawable-nodpi` folder (replacing the existing file)
+  inside `app/src/main/res/drawable-nodpi` folder (replacing the existing file)
+- Dimension should be 576x576
 - Now the image will be shown in your app's splash screen

@@ -1,8 +1,16 @@
-**NOTE**: Whenever I say, just update the version, it means go to `build.gradle (app)` and find the line that looks like
+**NOTE**: Whenever I say, "just update the version", it means go to `build.gradle (app)` and find the line that looks like this
 ```gradle
 implementation 'com.github.zixpo:candybar:<version>'
 ```
 and replace the `<version>` with the latest version, ok? Good.
+
+## From `v3.18.4` to `v3.19.0`
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/64077448f22cb69233b0b7d27ab0229d37780d69) commit.
+- Sync Gradle
+
+Other Changes:
+- Themes have changed. Check [theme setup guide](./Setting-up-theme-colors.md).
+- Splash screen icon size has changed. Make it 576x576 and place it inside of `drawable-nodpi`
 
 ## From `v3.18.3` to `v3.18.4`
 - Follow [this](https://github.com/zixpo/candybar-sample/commit/8f8517b31167cfaf72214b95c2f7090599517215) commit.

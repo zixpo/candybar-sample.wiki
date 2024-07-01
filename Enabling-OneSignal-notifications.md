@@ -9,18 +9,18 @@ OneSignal can be used to send your users notifications.
 
 ### 2. Setting up your app
 #### Setting up `build.gradle`
-* Open your app's `build.gradle` (`app/build.gradle` or `build.gradle(Module : app)`)
-* Remove `/*` and `*/` in line `2` and line `12`
-* Fid this line at the end of the file and remove `//` (double slash)
-  ````
-  //implementation 'com.onesignal:OneSignal:[4.0.0, 4.99.99]'
-  ````
+* Open your app's `build.gradle` (`app/build.gradle` or `build.gradle (Module: app)`)
+* Find this line (around line 56) and remove `//` (double slash)
+  ```
+  //implementation 'com.onesignal:OneSignal:[5.0.0, 5.99.99]'
+  ```
+* Sync Gradle
 
 #### Setting up `CandyBar.java`
 * Open `app/src/main/java/.../applications/CandyBar.java`
 * Go to line `6` and you will find `//import`, remove `//` (double slash)
-* Go to line `13` and `22` and remove `/*` and `*/`
-* On line 20, replace `YOUR_ONESIGNAL_APP_ID_HERE` with your OneSignal App ID
-* Do Gradle sync
+* Go to line `15` and `22` and remove `/*` and `*/`
+* On line 20, replace `YOUR_ONESIGNAL_APP_ID` with your OneSignal App ID
+* Go to line `36` and `44` and remove `/*` and `*/`
 
 OneSignal notification is now enabled in your app. Go and send some notifications ;)

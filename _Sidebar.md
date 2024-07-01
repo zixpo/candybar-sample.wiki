@@ -1,5 +1,6 @@
 - [Updating the dashboard](./Updating-the-dashboard)
 - [Migrating from the old CandyBar](./Migrating-from-the-old-CandyBar)
+- [Adding icons and making them work](./Adding-icons-and-making-them-work)
 
 # Necessary Parts
 - [Setting up the package](./Setting-up-the-package)

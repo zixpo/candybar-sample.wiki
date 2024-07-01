@@ -5,7 +5,7 @@ implementation 'com.github.zixpo:candybar:<version>'
 and replace the `<version>` with the latest version, ok? Good.
 
 ## From `v3.19.0` to `v3.20.0`
-- Follow [this](https://github.com/zixpo/candybar-sample/commit/705787f860769576c1405d91fc34b37ecde7d70d) commit
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/04caa6c75f75305ba140ad2a45186abf2954fe81) commit
 - Sync Gradle
 
 ## From `v3.18.4` to `v3.19.0`

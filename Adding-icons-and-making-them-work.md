@@ -1,5 +1,3 @@
-# Adding icons and making them work
-
 ## Icons
 
 - The recommended icon size is 256×256 px 

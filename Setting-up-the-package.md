@@ -11,7 +11,7 @@ First, download the sample project. [Click here to download the ZIP](https://git
 
 ### 2. Import Project to Android Studio
 - Find the file that you have just downloaded.
-  Extract it (You can find something like `Extract Here` if you're using WinZIP or WinRAR).
+  Extract it (You can find something like `Extract Here` or `Extract All`).
   Rename the folder to whatever you want (like your icon pack's name). This folder is our project folder.
 - Open Android Studio. Choose `Open`. Locate and choose your project folder.
 

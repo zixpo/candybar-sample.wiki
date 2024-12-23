@@ -4,6 +4,11 @@ implementation 'com.github.zixpo:candybar:<version>'
 ```
 and replace the `<version>` with the latest version, ok? Good.
 
+## From `v3.20.3` to `v3.21.0`
+- Update Android Studio to the latest version
+- Follow [this](https://github.com/zixpo/candybar-sample/commit/a9b78b3242e107ecf7df9f18dc2fbc3a25b85654) commit
+- Sync Gradle
+
 ## From `v3.20.2` to `v3.20.3`
 - Just update the version
 
